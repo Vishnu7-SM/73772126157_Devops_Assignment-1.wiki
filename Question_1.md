@@ -33,6 +33,4 @@ Commands:
 ![merge](https://github.com/Vishnu7-SM/73772126157_Devops_Assignment-1/assets/154100533/80f64788-724d-43ed-b9d5-e7d7a7acdeb0)
 
 
-* Branch Protection rules
-![protection_rule](https://github.com/Vishnu7-SM/73772126157_Devops_Assignment-1/assets/154100533/85a5ffe8-518f-4d4d-8da9-d9355e8ca869)
 
